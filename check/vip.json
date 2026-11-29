@@ -5,7 +5,7 @@
         "2174-661B-DFEC-5580": {
             "name": "safwan-service",
             "enabled": true,
-            "grace_days": 0,
+            "grace_days": 2,
             "note": "حسنا",
             "created": "2026-11-29"
         }
