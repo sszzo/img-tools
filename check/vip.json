@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "devices": {
         "2174-661B-DFEC-5580": {
             "name": "safwan-service",
@@ -8,6 +8,12 @@
             "grace_days": 2,
             "note": "حسنا",
             "created": "2026-11-29"
+        },
+        "B6EF-5225-BF3B-B659": {
+            "name": "hp mktb - safwan",
+            "enabled": true,
+            "grace_days": 333,
+            "created": "2026-11-30"
         }
     }
 }
